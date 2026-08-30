@@ -1,0 +1,173 @@
+/* Inter Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* font-family: "Inter", sans-serif; */
+/* paleta de colores: 
+Transparen Yellow: #f5efc6 con negro
+Screptre Red: #4d0e12 con blanco
+Cerulean blue: #a5bcd6 con negro
+Potting Soil - Marron: #4a2e27 con blanco
+Java Brown: #231815 con blanco
+*/
+
+/* Siempre debe estar para reseteo de margenes en navegadores */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Generalidades del cuerpo completo */
+
+/* Fuente e interlineado a todo el cuerpo*/
+
+body {
+    font-family: "Inter", sans-serif;
+    line-height: 1.6rem;
+}
+
+/* Enlaces y listas sin decoración o línea */
+
+a,
+li {
+    text-decoration: none;
+    list-style: none;
+}
+
+/* H1 Proyecto Cod más nav y lista */
+
+header,
+footer {
+    padding: 2rem;
+    border: 0.1rem solid #a5bcd6;
+    display: flex;
+    /* Por defecto así como esta lo trabaja horizontal */
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4d0e12;
+    background-image: url("../img/cafecitos.png");
+    width: 100%;
+    color: white;
+}
+
+header nav ul,
+footer ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+header nav ul li a,
+footer nav ul li a,
+footer p {
+    color: white;
+    font-size: 1.2rem;
+}
+
+/* Impacta página 1 (index) más página de proyectos */
+
+main {
+    color: #231815;
+    background-color: #f3f0df;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+.hero {
+    background-color: #a5bcd6;
+    color: #231815;
+    /* Para habilitar la función del contenedor*/
+    display: flex;
+    /* Para verlo uno debajo del otro*/
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.hero h2 {
+    font-size: 2rem;
+}
+
+.hero a {
+    background-color: #231815;
+    color: #f5efc6;
+    padding: 0.5rem;
+    border: 0.1rem solid #f5efc6;
+    margin-top: 0.5rem;
+}
+
+section {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tarjeta {
+    background-color: #a5bcd6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.tarjeta img {
+    margin: 1rem;
+}
+
+.tarjeta h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Impacta en page de "Proyectos e Inicio" */
+
+img {
+    max-width: 100%;
+}
+
+/* Página 2 - Sobre mí */
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+}
+
+.sobre-mi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 1rem;
+}
+
+/* <=============> 
+
+Página 3 y 4 - FAQS y contacto
+Solo le impacta la configuración del main, body y section gnales
+
+Posibles configuraciones: 
+
+.sin-configurar {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin: 1rem;
+    padding: 1rem
+} 
+
+<==============> */ 
